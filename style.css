@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.road{
+  border-bottom: 100px solid gray;
+  height: 100%;
+  animation: back 10s infinite ease-in;
+  position: relative;
+}
+
+.car{
+  position: relative;
+  background-color: rebeccapurple;
+  display: inline-block;
+  height: 100px;  
+  width: 200px;
+  position: relative;
+  top: 78%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  animation: play 3s infinite cubic-bezier(0,0,1,1);
+  border-radius: 12px;
+  z-index: 1;
+}
+
+.wheel{
+  position: relative;
+  background-color: white;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  position: relative;
+  top: 20px;
+  border: 5px solid black;
+  border-top: 5px solid gray;
+  animation: rotate 300ms infinite cubic-bezier(0,0,1,1);
+}
+
+@keyframes play {
+  0%{
+    left: 0;
+  }
+  100%{
+    left: 100%;
+  }
+}
+
+@keyframes rotate {
+  0%{
+    transform: rotate(0);
+  }
+  100%{
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes back {
+  0%{
+    background-color: skyblue; 
+  }
+  100%{
+    background-color: rgb(255, 217, 0);
+  }
+}
+
+.steam{
+  background-color: brown;
+  height: 205px;
+  width: 50px;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.branch{
+  height: 100px;
+  width: 100px;
+  background-color: green;
+  position: absolute;
+}
+
+.tree{
+  position: relative;
+  animation: tr 1s infinite cubic-bezier(0,0,1,1);
+  bottom: 0%;
+  top: 44%;
+  height: 500px;
+}
+
+.b1{
+  left: -30px;
+  bottom: 100%;
+}
+
+.b2{
+  left: -85px;
+  bottom: 90%;
+}
+
+.b3{
+  bottom: 90%;
+  left: -40px;
+}
+
+.b4{
+  bottom: 90%;
+  left: 3%;
+}
+
+@keyframes tr {
+  0%{
+    left: 100%;
+  }
+  100%{
+    left: 0;
+  }
+}
+
+.sky{
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  top: 0;
+  animation: cld 60s infinite cubic-bezier(0,0,1,1);
+}
+
+.cloud{
+  height: 50px;
+  width: 100px;
+  background-color: white;
+  position: absolute;
+  top: 0;
+  border-radius: 50%;
+}
+
+.c1{
+  top: 5px;
+  left: 30px;
+}
+
+.c2{
+  top: 5px;
+  left: 90px;
+}
+
+.c3{
+  top: 40px;
+  left: 80px;
+}
+
+@keyframes cld {
+  0%{
+    left: 0;
+  }
+  100%{
+    left: 100%;
+  }
+}
+
+.sun{
+  position: absolute;
+  background-color: orange;
+  height: 50px;
+  width: 50px;
+  top: 30%;
+  border-radius: 50%;
+  animation: rise 10s infinite cubic-bezier(0,0,1,1);
+}
+
+@keyframes rise {
+  0%{
+    top: 30%;
+    left: 0;
+  } 
+  50%{
+    top: 10%;
+    left: 50%;
+  } 
+  100%{
+    top: 30%;
+    left: 100%;
+  }
+}
